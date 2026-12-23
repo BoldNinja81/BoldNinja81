@@ -1,16 +1,24 @@
-## Hi there 👋
+# Good morning, I'm BoldNinja81
 
-<!--
-**BoldNinja81/BoldNinja81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. Learning, building, repeating.
 
-Here are some ideas to get you started:
+> Hi everyone. Open-source maintainer, Julia enjoyer. Into 3D printing. Speaks Ukrainian, Hebrew & a bit of Polish. Building things with Elixir. 🛰️ 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Swift` · `Go & PostgreSQL` · `Rust & WebAssembly` · `Rust & Linux` · `Python & Flask` · `Python & FastAPI`
+
+### Fun fact
+
+- ⚡ My editor config is older than some of my repos.
+
+### Currently
+
+- 📚 Learning Bash and PHP
+- 🔨 Building a static site generator
+- 🧪 Exploring Python
+
+### A few things about me
+
+- ⚡ Loves indie music
+- 🗣️ Native German, fluent Greek
+- 🌱 Learning English and Spanish
+- 🔭 Currently building a small CLI tool
